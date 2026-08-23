@@ -1,0 +1,130 @@
+{
+  "_metadata": {
+    "owner": "NSE Scanner Agent",
+    "source": "NSE Indices - Nifty 50 Index Factsheet",
+    "url": "https://www.niftyindices.com/reports/index-factsheet",
+    "as_of_date": "2024-01-01",
+    "note": "EXAMPLE DATA - Weights are placeholders. Update from official NSE factsheet."
+  },
+  "sectors": {
+    "Financial Services": {
+      "weight_pct": "EXAMPLE: 37.2",
+      "symbols": [
+        "HDFCBANK",
+        "ICICIBANK",
+        "KOTAKBANK",
+        "AXISBANK",
+        "SBIN",
+        "INDUSINDBK",
+        "BAJFINANCE",
+        "BAJAJFINSV",
+        "HDFCLIFE",
+        "SBILIFE"
+      ]
+    },
+    "Information Technology": {
+      "weight_pct": "EXAMPLE: 13.5",
+      "symbols": [
+        "TCS",
+        "INFY",
+        "HCLTECH",
+        "WIPRO",
+        "TECHM"
+      ]
+    },
+    "Oil Gas & Consumable Fuels": {
+      "weight_pct": "EXAMPLE: 12.1",
+      "symbols": [
+        "RELIANCE",
+        "ONGC",
+        "BPCL",
+        "COALINDIA"
+      ]
+    },
+    "Fast Moving Consumer Goods": {
+      "weight_pct": "EXAMPLE: 8.4",
+      "symbols": [
+        "HINDUNILVR",
+        "ITC",
+        "NESTLEIND",
+        "BRITANNIA",
+        "TATACONSUM"
+      ]
+    },
+    "Automobile": {
+      "weight_pct": "EXAMPLE: 7.2",
+      "symbols": [
+        "MARUTI",
+        "TATAMOTORS",
+        "M&M",
+        "BAJAJ-AUTO",
+        "HEROMOTOCO",
+        "EICHERMOT"
+      ]
+    },
+    "Healthcare": {
+      "weight_pct": "EXAMPLE: 4.8",
+      "symbols": [
+        "SUNPHARMA",
+        "DRREDDY",
+        "CIPLA",
+        "APOLLOHOSP",
+        "DIVISLAB"
+      ]
+    },
+    "Metals & Mining": {
+      "weight_pct": "EXAMPLE: 4.1",
+      "symbols": [
+        "TATASTEEL",
+        "HINDALCO",
+        "JSWSTEEL",
+        "ADANIENT"
+      ]
+    },
+    "Construction": {
+      "weight_pct": "EXAMPLE: 3.2",
+      "symbols": [
+        "LT"
+      ]
+    },
+    "Construction Materials": {
+      "weight_pct": "EXAMPLE: 2.8",
+      "symbols": [
+        "ULTRACEMCO",
+        "GRASIM"
+      ]
+    },
+    "Consumer Durables": {
+      "weight_pct": "EXAMPLE: 2.4",
+      "symbols": [
+        "TITAN",
+        "ASIANPAINT"
+      ]
+    },
+    "Power": {
+      "weight_pct": "EXAMPLE: 2.1",
+      "symbols": [
+        "NTPC",
+        "POWERGRID"
+      ]
+    },
+    "Telecommunication": {
+      "weight_pct": "EXAMPLE: 1.8",
+      "symbols": [
+        "BHARTIARTL"
+      ]
+    },
+    "Services": {
+      "weight_pct": "EXAMPLE: 0.9",
+      "symbols": [
+        "ADANIPORTS"
+      ]
+    },
+    "Chemicals": {
+      "weight_pct": "EXAMPLE: 0.5",
+      "symbols": [
+        "UPL"
+      ]
+    }
+  }
+}
